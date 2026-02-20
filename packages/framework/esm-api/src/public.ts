@@ -17,3 +17,5 @@ export * from './environment';
 export * from './types';
 export * from './openmrs-fetch';
 export * from './openmrs-backend-dependencies';
+
+export { parseRestError, type RestApiGlobalError, type RestApiFieldError } from './parse-rest-error';
